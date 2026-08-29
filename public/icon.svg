@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="50%" stop-color="#eab308"/>
+      <stop offset="100%" stop-color="#ca8a04"/>
+    </linearGradient>
+    <linearGradient id="blueWave" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Rounded App Background -->
+  <rect width="512" height="512" rx="115" fill="url(#bg)" stroke="#38bdf8" stroke-width="6" stroke-opacity="0.3"/>
+  
+  <!-- Glowing Globe Grid Circle -->
+  <circle cx="256" cy="256" r="170" fill="none" stroke="url(#blueWave)" stroke-width="8" opacity="0.4" filter="url(#glow)"/>
+  <ellipse cx="256" cy="256" rx="170" ry="75" fill="none" stroke="#38bdf8" stroke-width="4" opacity="0.3"/>
+  <ellipse cx="256" cy="256" rx="75" ry="170" fill="none" stroke="#38bdf8" stroke-width="4" opacity="0.3"/>
+  <line x1="86" y1="256" x2="426" y2="256" stroke="#38bdf8" stroke-width="4" opacity="0.4"/>
+  <line x1="256" y1="86" x2="256" y2="426" stroke="#38bdf8" stroke-width="4" opacity="0.4"/>
+
+  <!-- Center Flag Shield with Golden Crown -->
+  <g transform="translate(156, 130)">
+    <!-- Silk Flag Shape -->
+    <path d="M 10 30 Q 55 10 100 30 T 190 30 L 180 150 Q 135 130 90 150 T 0 150 Z" fill="url(#blueWave)" opacity="0.9" />
+    <path d="M 10 30 Q 55 10 100 30 T 190 30 L 180 90 Q 135 70 90 90 T 0 90 Z" fill="#ef4444" opacity="0.95" />
+    <path d="M 10 30 Q 55 10 100 30 T 190 30 L 180 60 Q 135 40 90 60 T 0 60 Z" fill="#f8fafc" opacity="0.95" />
+  </g>
+
+  <!-- Golden Royal Crown on Top -->
+  <g transform="translate(166, 140)">
+    <path d="M 0 60 L 30 10 L 90 40 L 150 10 L 180 60 Z" fill="url(#gold)" filter="url(#glow)"/>
+    <circle cx="30" cy="10" r="8" fill="#ffffff"/>
+    <circle cx="90" cy="40" r="8" fill="#ffffff"/>
+    <circle cx="150" cy="10" r="8" fill="#ffffff"/>
+    <circle cx="90" cy="65" r="10" fill="#ef4444"/>
+  </g>
+
+  <!-- Text "SOYKGAMES" -->
+  <text x="256" y="380" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="42" fill="#ffffff" text-anchor="middle" letter-spacing="3">SOYKGAMES</text>
+  <text x="256" y="420" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="20" fill="url(#gold)" text-anchor="middle" letter-spacing="6">FLAG QUIZ</text>
+</svg>

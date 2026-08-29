@@ -1,0 +1,113 @@
+import { BotCharacter } from "../types";
+
+export const SOYINKA_BOTS: BotCharacter[] = [
+  {
+    id: "debutante",
+    name: "Atlas",
+    avatar: "🧭",
+    role: "Explorateur Novice • SoykGames",
+    description: "Un jeune voyageur passionné qui révise ses drapeaux et capitales à son rythme.",
+    accuracy: 0.62,
+    speedRange: [2.2, 4.0],
+    accentColor: "from-sky-500 to-blue-600",
+    badge: "Apprenti",
+    quote: "J'étudie encore les petites îles du Pacifique, mais je donne tout !",
+    taunts: [
+      "Pas mal, mais je me rattrape sur les prochains drapeaux !",
+      "Voyons qui connaît le mieux ce continent !",
+      "Tu es rapide, gardons le rythme !",
+    ],
+    praises: [
+      "Impressionnant, quel coup d'œil !",
+      "Bravo pour cette réponse nette et précise !",
+      "Tu maîtrises parfaitement ta géographie !",
+    ],
+    mistakeReactions: [
+      "Aïe, j'ai confondu deux pays voisins !",
+      "Oups, j'ai hésité sur la couleur du blason !",
+      "Bien joué, c'était une question très pointue !",
+    ],
+  },
+  {
+    id: "savante",
+    name: "Sora",
+    avatar: "🦊",
+    role: "Stratège des Drapeaux & Merveilles • SoykGames",
+    description: "Une redoutable spécialiste des drapeaux rares, fleuves du monde et merveilles historiques.",
+    accuracy: 0.85,
+    speedRange: [1.5, 2.8],
+    accentColor: "from-emerald-500 to-teal-600",
+    badge: "Championne",
+    quote: "Aucun drapeau ni aucune capitale ne m'échappe !",
+    taunts: [
+      "Ce drapeau est un classique incontournable !",
+      "Attention, j'enchaîne les bonnes réponses !",
+      "Prépare-toi, j'accélère la cadence !",
+    ],
+    praises: [
+      "Superbe vitesse de réflexion !",
+      "Un duel de très haut niveau, j'adore !",
+      "Tu as l'œil aiguisé sur les moindres détails !",
+    ],
+    mistakeReactions: [
+      "Bien joué, cette subtilité m'a échappé !",
+      "Argh, j'ai répondu trop vite !",
+      "Joli piège cartographique, bien vu !",
+    ],
+  },
+  {
+    id: "extreme",
+    name: "Titan",
+    avatar: "⚡",
+    role: "Grand Maître Cartographe • SoykGames",
+    description: "Un vétéran des compétitions mondiales de géographie. Rapide, précis et redoutable.",
+    accuracy: 0.94,
+    speedRange: [0.9, 1.8],
+    accentColor: "from-amber-500 to-yellow-500",
+    badge: "Grand Maître",
+    quote: "J'ai arpenté les 198 pays et mémorisé chacun de leurs emblèmes.",
+    taunts: [
+      "Réponse immédiate et assurée !",
+      "La géographie est une seconde nature pour moi !",
+      "Montre-moi l'étendue de tes connaissances !",
+    ],
+    praises: [
+      "Un réflexe digne d'un grand maître mondial !",
+      "Incroyable sang-froid sous pression !",
+      "Tu as un niveau d'érudition exceptionnel !",
+    ],
+    mistakeReactions: [
+      "Une hésitation rare de ma part !",
+      "Tu as su saisir la bonne nuance !",
+      "Chapeau bas, superbe manche !",
+    ],
+  },
+  {
+    id: "legendaire",
+    name: "Oracle Impérial",
+    avatar: "👑",
+    role: "Gardien des Savoirs & Empires • SoykGames",
+    description: "Le maître ultime du savoir. Connaît l'histoire antique, les fleuves sacrés et les records du monde.",
+    accuracy: 0.98,
+    speedRange: [0.7, 1.4],
+    accentColor: "from-purple-500 to-pink-600",
+    badge: "Boss Légendaire",
+    quote: "Des pharaons aux empires modernes, la Terre n'a aucun secret pour moi.",
+    taunts: [
+      "La richesse des siècles éclaire mon chemin !",
+      "Chaque capitale a son histoire gravée dans ma mémoire !",
+      "Prouve ta valeur face à l'Oracle !",
+    ],
+    praises: [
+      "Tu possèdes l'érudition des plus grands explorateurs !",
+      "Une performance véritablement magistrale !",
+      "Tu as tout mon respect pour ce sans-faute !",
+    ],
+    mistakeReactions: [
+      "Un détail historique précieux et rare !",
+      "Tu as su percer ce secret avant moi !",
+      "Toutes mes félicitations pour cette belle trouvaille !",
+    ],
+  },
+];
+

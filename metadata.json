@@ -1,0 +1,6 @@
+{
+  "name": "SoykGames par Soyinka Studio - Flag Quiz & Culture Générale",
+  "description": "Jeu de quiz de drapeaux et géographie contre les Bots de Soyinka Studio. Drapeaux 3D en texture de soie et satin ondulant sans mât, GeoGuessr 360°, système de notation à 3 étoiles, duels 1v1 et 2v2 en équipe, et classement mondial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

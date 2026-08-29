@@ -1,0 +1,55 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "User profile with game stats, VIP status, role and ban state",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "email": { "type": "string", "format": "email" },
+        "pseudo": { "type": "string", "maxLength": 50 },
+        "avatar": { "type": "string", "maxLength": 10 },
+        "title": { "type": "string", "maxLength": 80 },
+        "country": { "type": "string", "maxLength": 80 },
+        "role": { "type": "string", "enum": ["admin", "user", "moderator"] },
+        "authProvider": { "type": "string", "enum": ["google", "facebook", "email", "guest"] },
+        "isVip": { "type": "boolean" },
+        "isBanned": { "type": "boolean" },
+        "infiniteCoins": { "type": "boolean" },
+        "coins": { "type": "number" },
+        "xp": { "type": "number" },
+        "level": { "type": "number" },
+        "totalWins": { "type": "number" },
+        "totalMatches": { "type": "number" },
+        "highestStreak": { "type": "number" },
+        "updatedAt": { "type": "number" }
+      },
+      "required": ["id", "pseudo"]
+    },
+    "GameRoom": {
+      "title": "GameRoom",
+      "description": "Multiplayer duel room",
+      "type": "object",
+      "properties": {
+        "code": { "type": "string" },
+        "hostId": { "type": "string" },
+        "name": { "type": "string" },
+        "category": { "type": "string" },
+        "status": { "type": "string" },
+        "players": { "type": "array" },
+        "createdAt": { "type": "number" }
+      },
+      "required": ["code", "hostId"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "UserProfile",
+      "description": "Registered and connected users and their gameplay statistics"
+    },
+    "/rooms/{roomId}": {
+      "schema": "GameRoom",
+      "description": "Active multiplayer match rooms"
+    }
+  }
+}

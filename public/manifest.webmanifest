@@ -1,0 +1,112 @@
+{
+  "name": "SoykGames par Soyinka Studio - Flag Quiz & Culture Générale",
+  "short_name": "SoykGames",
+  "description": "Jeu de quiz de drapeaux en soie 3D, géographie et culture générale contre les Bots intelligents de Soyinka Studio. Jouable 100% en ligne et hors-ligne.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["fullscreen", "standalone", "window-controls-overlay"],
+  "orientation": "portrait-primary",
+  "background_color": "#030712",
+  "theme_color": "#0f172a",
+  "id": "com.soykgames.flagquiz",
+  "categories": ["games", "education", "trivia"],
+  "lang": "fr-FR",
+  "dir": "ltr",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "/icon-96.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-144.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-256.png",
+      "sizes": "256x256",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-384.png",
+      "sizes": "384x384",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Jouer au Quiz",
+      "short_name": "Quiz",
+      "description": "Lancer une partie de quiz de drapeaux immédiate",
+      "url": "/?action=play",
+      "icons": [{ "src": "/shortcut-quiz.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Roue de la Fortune",
+      "short_name": "Roue",
+      "description": "Tourner la roue des récompenses quotidiennes",
+      "url": "/?action=spin",
+      "icons": [{ "src": "/shortcut-spin.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Mode 60s Sprint",
+      "short_name": "Sprint",
+      "description": "Défi chrono 60 secondes",
+      "url": "/?action=sprint",
+      "icons": [{ "src": "/shortcut-sprint.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/screenshot-mobile.png",
+      "sizes": "540x1170",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Partie de Quiz des Drapeaux 3D sur Mobile"
+    },
+    {
+      "src": "/screenshot-desktop.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "SoykGames Arène Multijoueur et Solo"
+    }
+  ]
+}
